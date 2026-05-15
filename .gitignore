@@ -1,0 +1,23 @@
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build
+target/
+*.class
+*.war
+*.jar
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
