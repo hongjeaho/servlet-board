@@ -3,6 +3,7 @@ package kr.or.kapanet.filter;
 import javax.servlet.*;
 
 import java.io.IOException;
+import javax.servlet.annotation.WebFilter;
 
 /**
  * 한글 인코딩 필터
@@ -10,6 +11,7 @@ import java.io.IOException;
  * Spring Boot 에서는 기본적으로 UTF-8 인코딩이 자동 설정됩니다.
  * 순수 Servlet 에서는 이 필터를 직접 만들어야 합니다.
  */
+@WebFilter("/*")
 public class EncodingFilter implements Filter {
 
     @Override
