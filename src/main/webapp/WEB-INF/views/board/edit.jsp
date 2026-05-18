@@ -31,7 +31,7 @@
 </head>
 <body>
 <div class="container">
-    <h1>📝 게시글 수정</h1>
+    <h1> 게시글 수정</h1>
     <div class="card">
         <form action="${pageContext.request.contextPath}/board/update" method="post">
             <%-- id 는 hidden 으로 전달 --%>

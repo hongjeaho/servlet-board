@@ -37,15 +37,8 @@
 </head>
 <body>
 <div class="container">
-    <h1>✏️ 게시글 작성</h1>
+    <h1>게시글 작성</h1>
 
-    <div class="review-box">
-        <strong>🎓 코드 리뷰 포인트:</strong>
-        폼 전송 시 <code>BoardController.handleSave()</code>에서
-        <code>req.getParameter("title")</code>, <code>req.getParameter("content")</code>,
-        <code>req.getParameter("author")</code>를 각각 꺼내야 합니다.
-        Spring <code>@ModelAttribute</code>는 이 과정을 자동화합니다.
-    </div>
 
     <div class="card">
         <%-- action 경로도 문자열로 직접 입력 --%>

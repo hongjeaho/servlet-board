@@ -14,7 +14,7 @@
     </style>
 </head>
 <body>
-    <h1>📋 순수 Servlet MVC 게시판</h1>
+    <h1>Servlet MVC 게시판</h1>
     <p>Spring Boot 이전 - 순수 Servlet/JSP/JDBC 구현 실습</p>
     <a href="${pageContext.request.contextPath}/board/list">게시판 바로가기</a>
 </body>

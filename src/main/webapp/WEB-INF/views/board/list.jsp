@@ -25,7 +25,7 @@
         td a:hover { text-decoration: underline; }
         .empty { text-align: center; padding: 40px; color: #94a3b8; }
 
-        /* 교육용 코드 리뷰 박스 */
+        /* 코드 리뷰 박스 */
         .review-box { background: #fef3c7; border: 1px solid #f59e0b; border-radius: 8px;
                       padding: 16px; margin-bottom: 20px; font-size: 13px; }
         .review-box strong { color: #92400e; }
@@ -33,18 +33,10 @@
 </head>
 <body>
 <div class="container">
-    <h1>📋 게시판 목록</h1>
-
-    <%-- 교육용 코드 리뷰 힌트 (실제 서비스에서는 제거) --%>
-    <div class="review-box">
-        <strong>🎓 코드 리뷰 포인트:</strong>
-        이 페이지는 <code>BoardController</code>에서 <code>req.setAttribute("list", list)</code>로 전달된
-        데이터를 JSTL <code>&lt;c:forEach&gt;</code>로 출력합니다.
-        Spring Thymeleaf 에서는 <code>th:each</code>로 동일한 역할을 합니다.
-    </div>
+    <h1>게시판 목록</h1>
 
     <div class="toolbar">
-        <a href="${pageContext.request.contextPath}/board/write" class="btn btn-primary">✏️ 글쓰기</a>
+        <a href="${pageContext.request.contextPath}/board/write" class="btn btn-primary">글쓰기</a>
     </div>
 
     <table>

@@ -26,7 +26,7 @@
 </head>
 <body>
 <div class="container">
-    <h1>📄 게시글 상세</h1>
+    <h1> 게시글 상세</h1>
     <div class="card">
         <div class="title">${board.title}</div>
         <div class="meta">
